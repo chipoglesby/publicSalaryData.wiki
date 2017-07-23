@@ -1,6 +1,6 @@
 ## How to contribute:
 
-If you would like to contribute, feel free to fork this project and take a look at [states.md](states.md) to see what states need to be found and documented.
+If you would like to contribute, feel free to fork this project and take a look at [states.md](https://github.com/chipoglesby/publicSalaryData/blob/master/states.md) to see what states need to be found and documented.
 
 You can start by adding the following fields:
 
