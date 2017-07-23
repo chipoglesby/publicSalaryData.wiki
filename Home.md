@@ -6,12 +6,12 @@ You can start by adding the following fields:
 
 1. State: The name of the state
 1. Link: A link in markdown format. It should follow this format `[domain name](url link)`
-1. Government: Is the website a government website? true or false
+1. Government: Is the website a government website? `true` or `false`
 1. Year Updated: The last year the dataset was updated
-1. Exportable: Is there a file that can be exported: true or false
-1. Type: The type of the file that can be exported:   NA (if not applicable), csv, pdf, json, etc 
-1. Complete: Is the dataset complete? true, false, unknown
-1. Socrata: Is the data hosted in a socrata database? true or false
+1. Exportable: Is there a file that can be exported: `true` or `false`
+1. Type: The type of the file that can be exported:   `NA` (if not applicable), `csv`, `pdf`, `json`, etc 
+1. Complete: Is the dataset complete? `true`, `false`, `unknown`
+1. Socrata: Is the data hosted in a Socrata database? `true` or `false`
 
 ## Proposed steps:
 
@@ -19,6 +19,6 @@ Here are the proposed steps for how this project should flow. If you want to con
 
 1. Collect links for all states
 2. Collect data in a repeatable process for collection and parsing
-3. E.T.L data
+3. E.T.L data: clean, normalize, standardize columns
 4. Exploratory Data Analysis of data
 5. Visualize and publish
