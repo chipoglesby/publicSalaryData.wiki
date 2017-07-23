@@ -1,6 +1,3 @@
-Welcome to the publicSalaryData wiki!
-
-
 ## Proposed steps:
 
 1. Collect links for all states
